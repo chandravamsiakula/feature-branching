@@ -1,2 +1,3 @@
 console.log("version 3")
 console.log("bug fix")
+console.log("Conflict 1")
